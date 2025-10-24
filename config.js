@@ -49,13 +49,13 @@ const WEDDING_CONFIG = {
   invitation: {
     groomSide: {
       avatar: "assets/g1.jpg",
-      name: "Nguyễn Đức Mạnh<br> phone: 0976.917.363  ",
+      name: "Nguyễn Đức Mạnh     📞0976.917.363  ",
       parents: "Bố: Nguyễn Văn Duệ<br>Mẹ: Phạm Thị Thảo",
       address: "Địa chỉ: TDP Đãn Chàng 1, xã Hưng Hà, tỉnh Hưng Yên"
     },
     brideSide: {
       avatar: "assets/g2.jpg",
-      name: "Lê Thị thu Huyền<br>0364.650.115 ",
+      name: "Lê Thị thu Huyền      📞0364.650.115 ",
       parents: "Bố: Lê Hồng Tuấn<br>Mẹ: Nguyễn Thị Ngoại  ",
       address: "Địa chỉ:Xóm 10B Đoàn Xá - Xã Vân Đình - Hà Nội"
     }
